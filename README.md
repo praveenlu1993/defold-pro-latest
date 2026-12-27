@@ -62,3 +62,4 @@ Turn on the scriptable editor and commit a reusable template project in week one
 Defold is a trademark of its respective owner. Defold Pro Latest is a packaging of the editor and cloud tooling for Windows developers and is not affiliated with or endorsed by the trademark holder.
 
 <!-- m:8f8df4c72f -->
+
